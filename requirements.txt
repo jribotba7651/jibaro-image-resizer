@@ -1,0 +1,21 @@
+# Lightweight Background Removal - Optimized Dependencies
+# Total size: ~40-60MB depending on model choice
+
+# Core background removal (uses ONNX for efficiency)
+rembg==2.0.59
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Optional: GPU acceleration (uncomment if you have NVIDIA GPU)
+# onnxruntime-gpu>=1.16.0
+
+# The rembg package will automatically download the model on first use:
+# - u2net: ~25MB (best quality)
+# - u2net_human_seg: ~12MB (optimized for people)
+# - u2netp: ~4MB (lightweight, good for simple backgrounds)
+
+# Note: No TensorFlow or PyTorch needed - uses ONNX runtime for small size!
+# OpenCV is used for text detection and edge preservation features

@@ -1,0 +1,302 @@
+========================================
+¿DÓNDE ESTÁ LA SECCIÓN DEL ERASER?
+========================================
+
+PROBLEMA SOLUCIONADO: ¡Ahora hay SCROLLBAR!
+============================================
+
+La sección "Manual Eraser" está al FINAL del panel
+de controles. Necesitas hacer SCROLL HACIA ABAJO.
+
+========================================
+CÓMO VERLO:
+========================================
+
+OPCIÓN 1: Usar la Rueda del Mouse (RECOMENDADO)
+------------------------------------------------
+1. Coloca el mouse sobre el panel izquierdo (Controls)
+2. Gira la RUEDA DEL MOUSE hacia abajo ↓
+3. El panel se desplazará hacia abajo
+4. Verás aparecer "Manual Eraser:" al final
+
+OPCIÓN 2: Usar la Barra de Desplazamiento
+------------------------------------------
+1. Mira el panel izquierdo "Controls"
+2. En el LADO DERECHO del panel hay una barra vertical
+3. Click y arrastra la barra hacia ABAJO
+4. O click en la parte inferior de la barra
+5. Verás "Manual Eraser:" aparecer
+
+OPCIÓN 3: Usar las Flechas del Teclado
+---------------------------------------
+1. Click dentro del panel "Controls"
+2. Presiona FLECHA ABAJO ↓ repetidamente
+3. El panel se desplazará
+4. Verás "Manual Eraser:" al final
+
+========================================
+ORDEN VISUAL DE LOS CONTROLES:
+========================================
+
+Panel Izquierdo "Controls" (de arriba a abajo):
+------------------------------------------------
+
+[INICIO - Parte Superior]
+┌─────────────────────────┐
+│ [Open Image]            │
+│ [Process Image]         │
+│ [Save Result]           │
+│ ─────────────────────── │
+│ Model:                  │
+│ ○ u2net                 │
+│ ○ u2net_human_seg       │
+│ ○ u2netp                │
+│ ─────────────────────── │
+│ Quality Settings:       │
+│ ☑ Enable Alpha Matting  │
+│ Foreground Threshold    │
+│ ────●──────────→        │
+│ Background Threshold    │
+│ ────●──────────→        │
+│ Alpha Erode Size        │
+│ ────●──────────→        │
+│ Edge Feather (px)       │
+│ ────●──────────→        │
+│ Edge Smoothing          │
+│ ────●──────────→        │
+│ ─────────────────────── │
+│ Text Preservation:      │
+│ ☐ Preserve Text...      │
+│ Text Detection Sens...  │
+│ ────●──────────→        │
+│ ─────────────────────── │
+│                         │ <-- Haz SCROLL AQUÍ ↓
+│                         │
+└─────────────────────────┘
+
+       ↓ SCROLL HACIA ABAJO ↓
+       ↓ USA RUEDA DEL MOUSE ↓
+       ↓ O BARRA DE SCROLL ↓
+
+[FINAL - Parte Inferior] ← ¡AQUÍ ESTÁ!
+┌─────────────────────────┐
+│ Manual Eraser:          │ ← ¡NUEVA SECCIÓN!
+│ ☐ Enable Eraser Mode    │
+│   (click & drag...)     │
+│                         │
+│ Brush Size (px):        │
+│ ────●──────────→ [20]   │
+│                         │
+│ [Undo] [Reset]          │ ← NUEVOS BOTONES
+│ ─────────────────────── │
+│ No image loaded         │
+│ [═════════════]         │
+└─────────────────────────┘
+
+========================================
+VERIFICACIÓN VISUAL:
+========================================
+
+SI VES ESTO, estás en la parte SUPERIOR:
+-----------------------------------------
+✓ Botones: Open Image, Process Image, Save Result
+✓ Model selection (radio buttons)
+✓ Quality Settings
+
+SI VES ESTO, estás en la parte MEDIA:
+--------------------------------------
+✓ Text Preservation checkbox
+✓ Text Detection Sensitivity slider
+
+SI VES ESTO, ¡LLEGASTE AL FINAL! ✓
+-----------------------------------
+✓ "Manual Eraser:" (título en negrita)
+✓ "Enable Eraser Mode" (checkbox)
+✓ "Brush Size (px):" (slider)
+✓ Botones "Undo" y "Reset"
+
+========================================
+CARACTERÍSTICAS DE LA SCROLLBAR:
+========================================
+
+Ubicación:
+----------
+- En el BORDE DERECHO del panel "Controls"
+- Barra vertical delgada
+- Color gris claro
+
+Cómo Funciona:
+--------------
+1. Rueda del mouse: Scroll automático ✓ (MÁS FÁCIL)
+2. Click y arrastra la barra: Scroll manual
+3. Click en flechas arriba/abajo (si las hay)
+4. Click en área vacía de la barra: Salto rápido
+
+Indicador de Posición:
+----------------------
+- Rectángulo dentro de la barra
+- Si está arriba = Viendo parte superior
+- Si está en medio = Viendo parte media
+- Si está abajo = Viendo parte inferior (MANUAL ERASER)
+
+========================================
+INSTRUCCIONES PASO A PASO:
+========================================
+
+PASO 1: Abre la Aplicación
+---------------------------
+✓ Ya debería estar abierta
+✓ Busca la ventana "Jibaro Background Remover"
+
+PASO 2: Identifica el Panel Izquierdo
+--------------------------------------
+✓ Panel con título "Controls"
+✓ Tiene muchos botones y sliders
+✓ Está en el LADO IZQUIERDO de la ventana
+
+PASO 3: Mira el Lado Derecho del Panel
+---------------------------------------
+✓ Verás una BARRA VERTICAL delgada
+✓ Esa es la scrollbar
+✓ Puede ser gris o del color del sistema
+
+PASO 4: Usa la Rueda del Mouse
+-------------------------------
+✓ Coloca mouse ENCIMA del panel "Controls"
+✓ Gira la rueda hacia ABAJO (hacia ti)
+✓ El contenido se desplazará hacia abajo
+
+PASO 5: Sigue Haciendo Scroll
+------------------------------
+✓ Continúa girando la rueda hacia abajo
+✓ Verás pasar: Models, Quality Settings, Text Preservation
+✓ Hasta que aparezca "Manual Eraser:"
+
+PASO 6: ¡Lo Encontraste!
+-------------------------
+✓ Verás: "Manual Eraser:" en negrita
+✓ Checkbox: "Enable Eraser Mode"
+✓ Slider: "Brush Size (px):"
+✓ Botones: [Undo] [Reset]
+
+========================================
+SOLUCIÓN DE PROBLEMAS:
+========================================
+
+Problema: No veo la scrollbar
+------------------------------
+Solución:
+1. La scrollbar puede ser muy delgada
+2. Intenta usar RUEDA DEL MOUSE directamente
+3. Gira la rueda hacia abajo sobre el panel
+4. El contenido se moverá automáticamente
+
+Problema: El scroll no funciona
+--------------------------------
+Solución:
+1. Asegúrate de que el mouse está SOBRE el panel
+2. No sobre el área de visualización (derecha)
+3. Gira la rueda del mouse hacia ABAJO
+4. Si no funciona, click en el panel primero
+
+Problema: No llego hasta el final
+----------------------------------
+Solución:
+1. Sigue girando la rueda hacia abajo
+2. O arrastra la scrollbar hasta el FINAL
+3. Debe aparecer "Manual Eraser:"
+4. Si no aparece, reinicia la aplicación
+
+Problema: La ventana es muy pequeña
+------------------------------------
+Solución:
+1. Agranda la ventana (esquina inferior derecha)
+2. O maximiza la ventana (botón maximize)
+3. El panel se expandirá verticalmente
+4. Verás más controles sin hacer scroll
+
+========================================
+ATAJOS VISUALES:
+========================================
+
+Para ir DIRECTAMENTE al final:
+-------------------------------
+1. Click en la scrollbar
+2. Arrastra la barra hasta el FONDO
+3. Suelta
+4. Estarás en "Manual Eraser:" inmediatamente
+
+Para ir a un punto específico:
+-------------------------------
+- Arriba (inicio) = Top de scrollbar
+- Medio = Mitad de scrollbar
+- Abajo (eraser) = Bottom de scrollbar
+
+========================================
+CONFIRMACIÓN VISUAL:
+========================================
+
+Cuando LLEGUES al Manual Eraser, verás EXACTAMENTE:
+
+┌─────────────────────────────────────┐
+│ Manual Eraser:                      │
+│ ─────────────────────────────────── │
+│                                     │
+│ ☐ Enable Eraser Mode (click & drag │
+│    to remove)                       │
+│                                     │
+│ Brush Size (px):                    │
+│ ────────●───────────────→     [20]  │
+│                                     │
+│                                     │
+│ [  Undo  ]     [  Reset  ]         │
+│                                     │
+│ ─────────────────────────────────── │
+│                                     │
+│ No image loaded                     │
+│                                     │
+│ [═══════════════════════]           │
+│ Progress bar                        │
+└─────────────────────────────────────┘
+
+========================================
+DESPUÉS DE ENCONTRARLO:
+========================================
+
+1. ☑ Marca "Enable Eraser Mode"
+   → Cursor cambia a cruz (+)
+
+2. Ajusta "Brush Size"
+   → 20px es buen default
+   → Mueve slider a la derecha/izquierda
+
+3. Ve al área de visualización (derecha)
+   → Click y arrastra sobre objetos
+   → Se volverán transparentes
+
+4. Usa [Undo] si te equivocas
+   → Elimina último trazo
+
+5. Usa [Reset] para empezar de nuevo
+   → Vuelve al resultado del AI
+
+========================================
+RESUMEN RÁPIDO:
+========================================
+
+✓ El panel "Controls" ahora tiene SCROLLBAR
+✓ Usa RUEDA DEL MOUSE para hacer scroll
+✓ Scroll hacia ABAJO hasta el FINAL
+✓ Verás "Manual Eraser:" al final
+✓ Ahí están todos los controles del eraser
+
+¡Es así de simple! ↓
+
+========================================
+
+Si aún no lo ves después de hacer scroll,
+cierra y vuelve a abrir la aplicación.
+
+El scrollbar se agregó automáticamente.
+
+========================================

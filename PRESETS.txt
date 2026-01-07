@@ -1,0 +1,289 @@
+========================================
+RECOMMENDED QUALITY PRESETS
+========================================
+
+Use these settings as starting points, then fine-tune to your needs.
+
+----------------------------------------
+PORTRAIT / HEADSHOT
+----------------------------------------
+Model: u2net_human_seg
+Alpha Matting: ON
+Foreground Threshold: 240
+Background Threshold: 10
+Alpha Erode Size: 10
+Edge Feather: 8-12px
+Edge Smoothing: 5-8
+
+Best for: Professional headshots, profile pictures
+Result: Natural hair edges, smooth skin transitions
+
+
+----------------------------------------
+PRODUCT PHOTOGRAPHY (Hard Edges)
+----------------------------------------
+Model: u2net
+Alpha Matting: OFF
+Foreground Threshold: 250
+Background Threshold: 5
+Alpha Erode Size: 5
+Edge Feather: 0-3px
+Edge Smoothing: 0-2
+Preserve Text: OFF (unless product has labels)
+Text Sensitivity: N/A
+
+Best for: Electronics, furniture, packaged goods
+Result: Crisp, sharp edges suitable for e-commerce
+
+
+----------------------------------------
+PRODUCT PHOTOGRAPHY (Soft Edges)
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 245
+Background Threshold: 8
+Alpha Erode Size: 8
+Edge Feather: 5-8px
+Edge Smoothing: 3-5
+
+Best for: Clothing, fabric, organic products
+Result: Natural-looking edges with subtle transitions
+
+
+----------------------------------------
+PET / ANIMAL PHOTOGRAPHY
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 235
+Background Threshold: 12
+Alpha Erode Size: 12
+Edge Feather: 10-15px
+Edge Smoothing: 8-12
+
+Best for: Dogs, cats, animals with fur
+Result: Realistic fur edges with proper detail
+
+
+----------------------------------------
+OUTDOOR / COMPLEX BACKGROUNDS
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 230
+Background Threshold: 15
+Alpha Erode Size: 15
+Edge Feather: 12-18px
+Edge Smoothing: 10-15
+
+Best for: Outdoor scenes, busy backgrounds
+Result: Clean separation with natural transitions
+
+
+----------------------------------------
+QUICK / FAST PROCESSING
+----------------------------------------
+Model: u2netp
+Alpha Matting: OFF
+Foreground Threshold: 240
+Background Threshold: 10
+Alpha Erode Size: 10
+Edge Feather: 5px
+Edge Smoothing: 3
+
+Best for: Batch processing, simple backgrounds
+Result: Good quality with fastest speed
+
+
+----------------------------------------
+MAXIMUM QUALITY (Slow)
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 235
+Background Threshold: 12
+Alpha Erode Size: 12
+Edge Feather: 15px
+Edge Smoothing: 10
+
+Best for: Final production, hero images
+Result: Highest quality, best edge detail
+
+
+----------------------------------------
+TRANSPARENT LOGO / GRAPHICS
+----------------------------------------
+Model: u2net
+Alpha Matting: OFF
+Foreground Threshold: 255
+Background Threshold: 0
+Alpha Erode Size: 0
+Edge Feather: 0px
+Edge Smoothing: 0
+
+Best for: Logos, icons, graphics with solid backgrounds
+Result: Pixel-perfect edges, no anti-aliasing
+
+
+----------------------------------------
+HAIR / FUR INTENSIVE
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 225
+Background Threshold: 18
+Alpha Erode Size: 18
+Edge Feather: 18-25px
+Edge Smoothing: 12-18
+
+Best for: Long hair, fluffy animals
+Result: Exceptional detail in fine strands
+
+
+----------------------------------------
+STUDIO PORTRAIT (Professional)
+----------------------------------------
+Model: u2net_human_seg
+Alpha Matting: ON
+Foreground Threshold: 245
+Background Threshold: 8
+Alpha Erode Size: 8
+Edge Feather: 6-10px
+Edge Smoothing: 4-6
+
+Best for: Professional studio portraits
+Result: Magazine-quality separation
+
+
+----------------------------------------
+T-SHIRT WITH TEXT/GRAPHICS
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 240
+Background Threshold: 10
+Alpha Erode Size: 10
+Edge Feather: 3-5px
+Edge Smoothing: 3-5
+Preserve Text: ON
+Text Sensitivity: 35-45
+
+Best for: Apparel with printed text, logos
+Result: Complete product with all text preserved
+
+
+----------------------------------------
+PRODUCT WITH LABELS/BARCODES
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 245
+Background Threshold: 8
+Alpha Erode Size: 8
+Edge Feather: 2-4px
+Edge Smoothing: 2-4
+Preserve Text: ON
+Text Sensitivity: 30-40
+
+Best for: Packaged goods, bottles, boxes with text
+Result: Product + labels/barcodes clearly visible
+
+
+----------------------------------------
+SIGNS OR POSTERS
+----------------------------------------
+Model: u2net
+Alpha Matting: ON
+Foreground Threshold: 235
+Background Threshold: 12
+Alpha Erode Size: 12
+Edge Feather: 5-10px
+Edge Smoothing: 5-8
+Preserve Text: ON
+Text Sensitivity: 40-60
+
+Best for: Signage, posters, documents
+Result: All text readable and clear
+
+
+========================================
+TROUBLESHOOTING COMMON ISSUES
+========================================
+
+Problem: Halos around edges
+Solution: Increase Alpha Erode Size by 5-10
+
+Problem: Subject edges being cut off
+Solution: Increase Foreground Threshold by 10-20
+
+Problem: Background not fully removed
+Solution: Decrease Background Threshold by 5-10
+
+Problem: Edges too jagged
+Solution: Increase Edge Smoothing to 10-15
+
+Problem: Edges too blurry
+Solution: Decrease Edge Feather to 0-5
+
+Problem: Processing too slow
+Solution: Switch to u2netp model
+          Disable Alpha Matting
+
+Problem: Subject partially removed
+Solution: Increase Foreground Threshold to 250+
+          Increase Background Threshold to 15+
+
+Problem: Text is being removed from image
+Solution: Enable "Preserve Text & Details"
+          Set Text Sensitivity to 35-50
+          Increase to 60-80 for thin/faint text
+
+Problem: Too much background preserved with text
+Solution: Decrease Text Sensitivity to 20-30
+          Increase Background Threshold to 15+
+          Disable Preserve Text if background has unwanted text
+
+========================================
+BATCH PROCESSING TIPS
+========================================
+
+For consistent results in batch processing:
+
+1. Process one test image first
+2. Find optimal settings for that image type
+3. Note down the settings
+4. Apply same settings to entire batch
+5. Fine-tune individual images if needed
+
+Same lighting = Same settings work well
+Mixed lighting = May need individual adjustments
+
+========================================
+FILE FORMAT RECOMMENDATIONS
+========================================
+
+PNG:
+- Use for: Final masters, print, compositing
+- Size: Largest
+- Quality: Lossless
+- Transparency: Yes
+
+WebP:
+- Use for: Web uploads, social media
+- Size: 40% smaller than PNG
+- Quality: Excellent (quality 95)
+- Transparency: Yes
+
+JPEG:
+- Use for: Email, web (no transparency needed)
+- Size: Smallest
+- Quality: Very Good (quality 95)
+- Transparency: No (white background)
+
+========================================
+
+Experiment with these presets and find what works
+best for your specific images!
+
+========================================

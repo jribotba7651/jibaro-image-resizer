@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model cache (U2Net models)
+*.pth
+*.onnx
+.u2net/
+
+# Test images
+test_images/
+examples/
+*.jpg
+*.png
+*.jpeg
+*.bmp
+*.gif
+*.tiff
+*.webp
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

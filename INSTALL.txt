@@ -1,0 +1,81 @@
+========================================
+JIBARO BACKGROUND REMOVER - INSTALLATION
+========================================
+
+QUICK START (Windows)
+---------------------
+1. Double-click "run.bat"
+2. Wait for installation (first time only)
+3. Application will start automatically
+
+MANUAL INSTALLATION
+-------------------
+1. Open Command Prompt in this folder
+2. Run: pip install -r requirements.txt
+3. Run: python bg_remover.py
+
+REQUIREMENTS
+------------
+- Python 3.8 or higher
+- Internet connection (first run only, to download AI model)
+- 2GB RAM minimum (4GB+ recommended for large images)
+
+FIRST RUN
+---------
+On first run, the AI model will be downloaded (~25MB).
+This is a one-time download and takes 1-2 minutes.
+
+Models are saved to: C:\Users\YourName\.u2net\
+
+CHOOSING A MODEL
+----------------
+Inside the application, you can switch models:
+
+- u2net (25MB): Best quality, all subjects
+- u2net_human_seg (12MB): Faster, people only
+- u2netp (4MB): Fastest, simple backgrounds
+
+FILE SIZE SUMMARY
+-----------------
+Program code: <1MB
+Dependencies: ~15MB
+AI Model: 4-25MB (depending on choice)
+TOTAL: 20-50MB
+
+SUPPORTED IMAGE SIZES
+---------------------
+- Minimum: 100×100 pixels
+- Maximum: 16000×16000 pixels (16K)
+- Recommended: Up to 8K for best performance
+
+TROUBLESHOOTING
+---------------
+Problem: "Python not found"
+Solution: Install Python from https://www.python.org/
+          Make sure to check "Add to PATH" during installation
+
+Problem: "pip not found"
+Solution: Reinstall Python with pip included
+
+Problem: "Model download fails"
+Solution: Check internet connection
+          Try running as administrator
+
+Problem: "Out of memory"
+Solution: Close other applications
+          Use smaller model (u2netp)
+          Process smaller images
+
+Problem: Slow performance
+Solution: Use u2netp model
+          Disable Alpha Matting
+          Upgrade to SSD if using HDD
+
+SUPPORT
+-------
+Read README.md for detailed usage instructions
+Check quality settings guide for best results
+
+========================================
+Ready to start? Double-click run.bat!
+========================================

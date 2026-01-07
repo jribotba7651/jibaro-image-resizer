@@ -1,0 +1,177 @@
+========================================
+JIBARO BACKGROUND REMOVER - START HERE
+========================================
+
+QUICKEST START (Recommended):
+------------------------------
+1. Double-click "run.bat"
+2. Wait for automatic setup
+3. Start removing backgrounds!
+
+That's it! The batch file handles everything automatically.
+
+========================================
+WHAT YOU GET
+========================================
+
+✓ Lightweight: 20-50MB total (including AI model)
+✓ High Quality: Processes up to 16K resolution images
+✓ Fast: 1-3 seconds for HD images
+✓ Easy Tweaking: Real-time quality adjustments
+✓ Batch Processing: Process hundreds of images at once
+✓ Professional Results: AI-powered edge detection
+
+========================================
+FILES IN THIS FOLDER
+========================================
+
+run.bat          → Double-click to start (automatic setup)
+bg_remover.py    → Main program (don't run directly)
+requirements.txt → List of dependencies (auto-installed)
+
+README.md        → Complete documentation
+INSTALL.txt      → Installation instructions
+PRESETS.txt      → Quality settings for different image types
+START_HERE.txt   → This file
+
+========================================
+FIRST TIME SETUP
+========================================
+
+When you run.bat for the first time:
+
+1. Dependencies install (1-2 minutes)
+2. Application window opens
+3. On first image process, AI model downloads (~25MB)
+4. After that, everything is instant!
+
+Total first-time setup: 3-5 minutes
+After that: Instant startup every time
+
+========================================
+BASIC USAGE
+========================================
+
+1. Click "Open Image"
+2. Select your image
+3. Click "Process Image"
+4. (Optional) Tweak settings with sliders
+5. Click "Save Result"
+
+Done! Your image has transparent background.
+
+========================================
+CHOOSING THE RIGHT MODEL
+========================================
+
+Inside the app, you can switch models:
+
+┌─────────────────┬──────┬────────┬───────────┐
+│ Model           │ Size │ Speed  │ Best For  │
+├─────────────────┼──────┼────────┼───────────┤
+│ u2net           │ 25MB │ Medium │ Everything│
+│ u2net_human_seg │ 12MB │ Fast   │ People    │
+│ u2netp          │  4MB │ Fastest│ Simple BG │
+└─────────────────┴──────┴────────┴───────────┘
+
+Start with u2net for best quality!
+
+========================================
+QUICK TIPS
+========================================
+
+FOR BEST RESULTS:
+✓ Use good lighting in original photo
+✓ Clear separation between subject and background
+✓ Start with PRESETS.txt settings for your image type
+✓ Adjust sliders in small increments (5-10 at a time)
+
+FOR SPEED:
+✓ Use u2netp model
+✓ Disable "Alpha Matting"
+✓ Set Edge Feather to 0
+
+FOR QUALITY:
+✓ Use u2net model
+✓ Enable "Alpha Matting"
+✓ Edge Feather: 10-15px for natural look
+
+========================================
+KEYBOARD SHORTCUTS
+========================================
+
+Ctrl+O  → Open image
+Ctrl+S  → Save result
+
+========================================
+BATCH PROCESSING
+========================================
+
+To process many images at once:
+
+1. File → Batch Process
+2. Select all your images
+3. Choose output folder
+4. Wait for completion
+
+All images use your current quality settings!
+
+========================================
+FILE FORMATS
+========================================
+
+INPUT: PNG, JPEG, JPG, BMP, GIF, TIFF, WebP
+OUTPUT: PNG (transparency), JPEG (no transparency), WebP
+
+Recommendation: Save as PNG for maximum quality
+
+========================================
+NEED HELP?
+========================================
+
+1. Check PRESETS.txt for recommended settings
+2. Read README.md for detailed guide
+3. See INSTALL.txt for troubleshooting
+
+========================================
+COMMON QUESTIONS
+========================================
+
+Q: Does it work offline?
+A: Yes, after first model download
+
+Q: Is it free?
+A: Yes, completely free for any use
+
+Q: Can I process RAW files?
+A: Convert to JPEG/PNG first
+
+Q: Maximum image size?
+A: Up to 16K (16000×16000 pixels)
+
+Q: Minimum image size?
+A: 100×100 pixels
+
+Q: Can it handle photos with hair?
+A: Yes! Enable Alpha Matting and use Edge Feather
+
+Q: Batch processing limit?
+A: No limit, process thousands if needed
+
+Q: Does it need internet?
+A: Only for first-time model download
+
+Q: GPU required?
+A: No, works on any PC with CPU
+
+========================================
+READY TO START?
+========================================
+
+Double-click: run.bat
+
+Your first background removal is seconds away!
+
+========================================
+
+Version 1.0 | January 2026 | Jibaro Development

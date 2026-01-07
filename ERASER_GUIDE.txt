@@ -1,0 +1,520 @@
+========================================
+MANUAL ERASER TOOL - USER GUIDE
+========================================
+
+NEW FEATURE: Manual Eraser/Brush Tool
+Version: 1.2.0
+
+========================================
+WHAT IS IT?
+========================================
+
+The Manual Eraser tool lets you manually remove unwanted
+objects or areas that the AI didn't remove correctly.
+
+Think of it like Photoshop's eraser - you paint over areas
+and they become transparent.
+
+Use Cases:
+----------
+- Remove objects AI missed (logos, text, unwanted items)
+- Clean up edges that AI didn't handle well
+- Remove small artifacts or noise
+- Refine the mask manually for perfect results
+
+========================================
+HOW TO USE
+========================================
+
+STEP 1: Process Your Image First
+---------------------------------
+1. Open your image
+2. Click "Process Image"
+3. Wait for AI to remove background
+
+STEP 2: Enable Eraser Mode
+---------------------------
+In the "Manual Eraser" section:
+☑ Check "Enable Eraser Mode (click & drag to remove)"
+
+Notice:
+- Cursor changes to crosshair (+)
+- Status bar shows "Eraser Mode: Click and drag to remove areas"
+
+STEP 3: Adjust Brush Size
+--------------------------
+Use the "Brush Size (px)" slider:
+- 5px = Very fine, precise erasing
+- 20px = Default, good for most cases
+- 50px = Large areas
+- 100px = Maximum, for big regions
+
+STEP 4: Paint to Erase
+-----------------------
+- Click and drag over areas you want to remove
+- They will become transparent (checkerboard pattern)
+- Release mouse to finish stroke
+- Repeat as needed
+
+STEP 5: Undo if Needed
+-----------------------
+Click "Undo" button to remove last stroke
+- Can undo up to 10 strokes
+- Each click undoes one stroke
+
+STEP 6: Reset if Needed
+------------------------
+Click "Reset" button to:
+- Remove ALL manual edits
+- Return to original AI result
+- Confirmation dialog will appear
+
+STEP 7: Save Your Result
+-------------------------
+Click "Save Result" (Ctrl+S)
+- Saves the image with your manual edits
+- All formats supported (PNG, JPEG, WebP)
+
+========================================
+RECOMMENDED WORKFLOW
+========================================
+
+For Best Results:
+-----------------
+1. Process image with AI first
+2. Review what AI removed
+3. Enable eraser mode
+4. Set brush size small (10-15px) for precision
+5. Zoom in mentally (get close to screen) for fine work
+6. Paint over unwanted areas
+7. Use Undo if you make a mistake
+8. Disable eraser mode when done
+9. Save result
+
+========================================
+BRUSH SIZE GUIDE
+========================================
+
+5-10px: PRECISION WORK
+----------------------
+Use for:
+- Small text or logos
+- Fine details
+- Edge cleanup
+- Small artifacts
+
+Example: Removing a small watermark
+
+15-25px: GENERAL USE (RECOMMENDED)
+----------------------------------
+Use for:
+- Medium objects
+- Most editing tasks
+- Balanced precision and speed
+
+Example: Removing a person's hand from photo
+
+30-50px: LARGE AREAS
+--------------------
+Use for:
+- Big objects
+- Background sections
+- Quick rough work
+
+Example: Removing a large sign
+
+60-100px: MAXIMUM SIZE
+----------------------
+Use for:
+- Very large areas
+- Initial rough removal
+- Speed over precision
+
+Example: Removing entire background section
+
+========================================
+TIPS & TRICKS
+========================================
+
+TIP 1: Start Small
+------------------
+Begin with smaller brush size
+You can always increase if needed
+Easier to be precise than to undo
+
+TIP 2: Multiple Small Strokes
+------------------------------
+Instead of one long stroke:
+- Use many small strokes
+- Easier to undo mistakes
+- More control
+
+TIP 3: Zoom In (Mentally)
+--------------------------
+Get close to your screen for fine work
+Lean in to see details clearly
+
+TIP 4: Use Undo Liberally
+--------------------------
+Don't hesitate to undo
+Up to 10 undos available
+Experiment and refine
+
+TIP 5: Reset to Start Over
+---------------------------
+If you make many mistakes:
+- Click Reset
+- Returns to AI result
+- Start fresh
+
+TIP 6: Disable When Done
+-------------------------
+Uncheck "Enable Eraser Mode" when finished
+- Returns to normal view mode
+- Prevents accidental edits
+- Cursor returns to normal
+
+TIP 7: Save Often
+-----------------
+Save intermediate versions:
+- image_v1.png
+- image_v2.png
+- image_final.png
+
+Can always go back if needed
+
+========================================
+COMMON SCENARIOS
+========================================
+
+SCENARIO 1: AI Missed a Logo
+-----------------------------
+Problem: Product has logo, AI didn't remove it
+Solution:
+1. Enable eraser mode
+2. Brush size: 15-20px
+3. Paint over logo carefully
+4. Undo if you remove too much
+5. Save result
+
+SCENARIO 2: Text on Object Not Removed
+---------------------------------------
+Problem: Text still visible despite text preservation
+Solution:
+1. Enable eraser mode
+2. Brush size: 10-15px (text is usually small)
+3. Carefully paint over each letter
+4. Use small strokes for precision
+5. Undo any mistakes
+6. Save result
+
+SCENARIO 3: Background Fragment Remains
+----------------------------------------
+Problem: Small piece of background not removed
+Solution:
+1. Enable eraser mode
+2. Brush size: 20-30px
+3. Paint over remaining background
+4. Check edges for artifacts
+5. Clean up with smaller brush if needed
+6. Save result
+
+SCENARIO 4: Edge Cleanup
+-------------------------
+Problem: Edges have halos or artifacts
+Solution:
+1. Enable eraser mode
+2. Brush size: 5-10px (very small)
+3. Carefully trace along problematic edges
+4. Remove halos or fringing
+5. Smooth out rough spots
+6. Save result
+
+SCENARIO 5: Removed Too Much by AI
+-----------------------------------
+Problem: AI removed part of subject
+Solution:
+Unfortunately, eraser can only REMOVE, not ADD back
+Options:
+1. Reprocess with different settings
+2. Increase Foreground Threshold
+3. Enable Text Preservation if applicable
+4. Use different AI model
+
+Note: Future version may add "restore brush"
+
+========================================
+KEYBOARD & MOUSE CONTROLS
+========================================
+
+Mouse Actions:
+--------------
+Click = Start erasing
+Drag = Continue erasing (paints a line)
+Release = Stop erasing
+
+No Keyboard Shortcuts Yet:
+---------------------------
+(May be added in future version)
+- [ ] for smaller brush
+- ] for larger brush
+- Z for undo
+- R for reset
+
+========================================
+TECHNICAL DETAILS
+========================================
+
+How It Works:
+-------------
+1. Converts canvas coordinates to image coordinates
+2. Accounts for image scaling and position
+3. Paints circular brush on alpha channel
+4. Sets alpha to 0 (fully transparent)
+5. Updates display in real-time
+
+Performance:
+------------
+- Real-time editing (no lag)
+- Works with any image size
+- Undo stack: 10 strokes
+- Memory efficient
+
+Brush Shape:
+------------
+- Circular (not square)
+- Anti-aliased edges
+- Smooth interpolation between points
+
+Coordinate Mapping:
+-------------------
+- Automatically handles image scaling
+- Works at any zoom level
+- Pixel-perfect accuracy
+
+========================================
+LIMITATIONS
+========================================
+
+Current Limitations:
+--------------------
+1. Can only REMOVE, cannot add back
+2. No brush hardness control (always hard edge)
+3. No opacity/flow control (always 100%)
+4. No brush shape options (only circular)
+5. Undo limited to 10 strokes
+6. No keyboard shortcuts
+
+Future Enhancements (Potential):
+---------------------------------
+- Restore brush (paint back areas)
+- Brush hardness slider
+- Opacity control
+- Square/custom brush shapes
+- Unlimited undo
+- Keyboard shortcuts
+- Brush preview cursor
+- Quick size presets
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Problem: Eraser not working
+----------------------------
+Solution:
+1. Ensure "Enable Eraser Mode" is checked
+2. Make sure image is processed first
+3. Check cursor changed to crosshair
+4. Click and DRAG (not just click)
+
+Problem: Brush too big/small
+-----------------------------
+Solution:
+- Adjust "Brush Size" slider
+- 20px is good default
+- Try different sizes for different tasks
+
+Problem: Can't undo
+-------------------
+Solution:
+- Undo only works in eraser mode
+- Limited to last 10 strokes
+- If stack empty, nothing to undo
+
+Problem: Removed wrong area
+----------------------------
+Solution:
+1. Click "Undo" immediately
+2. Or click "Reset" to start over
+3. Be more careful with next stroke
+
+Problem: Edits not saved
+-------------------------
+Solution:
+1. Make sure to click "Save Result"
+2. Saving automatically includes manual edits
+3. Check file was saved to correct location
+
+Problem: Cursor not changing
+-----------------------------
+Solution:
+- Enable eraser mode
+- Cursor should become crosshair (+)
+- If not, try disabling and re-enabling
+
+========================================
+COMBINING WITH OTHER FEATURES
+========================================
+
+Eraser + Text Preservation:
+---------------------------
+1. Enable Text Preservation
+2. Process image
+3. If some text still removed:
+   - You CANNOT paint it back
+   - Increase Text Sensitivity
+   - Reprocess
+4. Use eraser for any remaining unwanted items
+
+Eraser + Alpha Matting:
+-----------------------
+1. Process with Alpha Matting ON
+2. Get smooth AI edges
+3. Use eraser for fine cleanup
+4. Best of both worlds
+
+Eraser + Batch Processing:
+---------------------------
+Cannot use eraser in batch mode
+Eraser is for individual image refinement
+Workflow:
+1. Batch process all images
+2. Open individual images that need cleanup
+3. Use eraser on each
+4. Save individually
+
+========================================
+BEST PRACTICES
+========================================
+
+DO:
+---
+✓ Process with AI first
+✓ Use appropriate brush size
+✓ Make multiple small strokes
+✓ Use Undo when needed
+✓ Save final result
+✓ Disable eraser when done
+
+DON'T:
+------
+✗ Don't use eraser before processing
+✗ Don't use maximum brush for fine work
+✗ Don't make one giant stroke
+✗ Don't forget to save
+✗ Don't leave eraser mode enabled
+✗ Don't expect to paint areas back
+
+========================================
+EXAMPLES
+========================================
+
+Example 1: T-Shirt Logo Removal
+--------------------------------
+Image: T-shirt with unwanted brand logo
+Steps:
+1. Process image (preserves shirt, removes background)
+2. Logo remains on shirt
+3. Enable eraser, brush size 18px
+4. Paint over logo
+5. Logo becomes transparent
+6. Save result
+
+Result: Clean t-shirt without logo
+
+Example 2: Watermark Removal
+-----------------------------
+Image: Product photo with small watermark
+Steps:
+1. Process image
+2. Watermark still visible
+3. Enable eraser, brush size 8px (small!)
+4. Carefully paint over watermark text
+5. Use undo if you remove product
+6. Save result
+
+Result: Clean product without watermark
+
+Example 3: Background Cleanup
+------------------------------
+Image: Portrait with some background fragments
+Steps:
+1. Process with AI
+2. Small background pieces remain
+3. Enable eraser, brush size 25px
+4. Paint over remaining background
+5. Reduce to 10px for edge cleanup
+6. Save result
+
+Result: Perfect portrait cutout
+
+========================================
+VERSION HISTORY
+========================================
+
+v1.2.0 - Manual Eraser Tool
+- Added Manual Eraser mode
+- Click and drag to remove areas
+- Brush size control (5-100px)
+- Undo functionality (10 strokes)
+- Reset to AI result
+- Automatic save of edited version
+
+========================================
+FREQUENTLY ASKED QUESTIONS
+========================================
+
+Q: Can I add areas back that AI removed?
+A: Not currently. Eraser only removes.
+   Workaround: Reprocess with different settings
+
+Q: Can I use eraser before processing?
+A: No, you must process with AI first
+
+Q: How many times can I undo?
+A: Up to 10 strokes (most recent)
+
+Q: Does brush have soft edges?
+A: No, currently hard-edged circular brush
+
+Q: Can I change brush opacity?
+A: No, always 100% (fully transparent)
+
+Q: Will eraser work on huge images?
+A: Yes, coordinates auto-scale correctly
+
+Q: Can I use eraser in batch mode?
+A: No, eraser is for individual refinement
+
+Q: Are keyboard shortcuts available?
+A: Not yet, may be added in future version
+
+========================================
+NEED MORE HELP?
+========================================
+
+1. Check README.md for general features
+2. See TEXT_PRESERVATION_GUIDE.txt for text features
+3. Read PRESETS.txt for recommended settings
+4. Try different brush sizes
+5. Practice on test images
+
+========================================
+
+Perfect your results with Manual Eraser!
+
+Version 1.2.0 | January 2026
+Jibaro Development Team
+
+========================================

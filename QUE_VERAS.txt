@@ -1,0 +1,217 @@
+========================================
+¿QUÉ VERÁS CUANDO SE ABRE EL PROGRAMA?
+========================================
+
+VENTANA PRINCIPAL:
+------------------
+
+┌─────────────────────────────────────────────────────────────┐
+│ Jibaro Background Remover - Lightweight & High Quality       │
+├──────────────┬──────────────────────────────────────────────┤
+│              │                                               │
+│  CONTROLES   │         ÁREA DE VISUALIZACIÓN                │
+│              │         (Fondo gris/negro)                    │
+│ ┌──────────┐│                                               │
+│ │Open Image││         Aquí aparecerá tu imagen              │
+│ └──────────┘│                                               │
+│ ┌──────────┐│                                               │
+│ │ Process  ││                                               │
+│ │  Image   ││                                               │
+│ └──────────┘│                                               │
+│ ┌──────────┐│                                               │
+│ │Save Resu ││                                               │
+│ └──────────┘│                                               │
+│              │                                               │
+│  Model:      │                                               │
+│  ○ u2net     │                                               │
+│  ○ u2net_... │                                               │
+│  ○ u2netp    │                                               │
+│              │                                               │
+│  Quality:    │                                               │
+│  ☑ Alpha Mat │                                               │
+│  ────●──────→│                                               │
+│  Foreground  │                                               │
+│              │                                               │
+│  ────●──────→│                                               │
+│  Background  │                                               │
+│              │                                               │
+│  [más ajus...│                                               │
+│              │                                               │
+│  [═════════] │                                               │
+│  Progress Bar│                                               │
+│              │                                               │
+├──────────────┴──────────────────────────────────────────────┤
+│ Status: Ready                                                │
+└──────────────────────────────────────────────────────────────┘
+
+========================================
+PASO A PASO - QUÉ HACER:
+========================================
+
+1. ABRIR IMAGEN:
+   - Click en "Open Image"
+   - Selecciona una foto (JPG, PNG, etc.)
+   - La imagen aparece en el área grande de la derecha
+
+   Verás: "Image loaded: 1920x1080px, 2.5MB"
+
+2. PROCESAR IMAGEN:
+   - Click en "Process Image"
+   - Barra de progreso se anima (líneas se mueven)
+   - Espera 2-5 segundos
+
+   PRIMERA VEZ: El modelo se descarga (~25MB)
+   Verás: "Downloading model..." - solo la primera vez
+
+   Verás cuando termine: "Processing complete!"
+
+3. VER RESULTADO:
+   - La imagen ahora tiene fondo TRANSPARENTE
+   - Verás un patrón de cuadros (checkerboard) donde
+     estaba el fondo - eso significa transparencia
+
+   ┌──────────────┐
+   │░░▓▓░░▓▓ <-- Cuadros grises/blancos = transparente
+   │▓▓░░▓▓░░
+   │  [Persona]  <-- Tu sujeto sin fondo
+   │▓▓░░▓▓░░
+   └──────────────┘
+
+4. AJUSTAR CALIDAD (Opcional):
+   - Mueve los sliders (barras deslizantes)
+   - El programa RE-PROCESA automáticamente
+   - Ve los cambios en tiempo real
+
+5. GUARDAR:
+   - Click en "Save Result"
+   - Elige dónde guardar
+   - Nombre sugerido: "foto_no_bg.png"
+   - Click "Guardar"
+
+   Verás: "Image saved successfully!"
+
+========================================
+SI NO VES LA VENTANA:
+========================================
+
+Razón 1: La ventana se abrió DETRÁS de otras ventanas
+Solución: Busca en la barra de tareas, aparece como
+          "Jibaro Background Remover"
+
+Razón 2: Error en Python
+Solución: Abre Command Prompt en la carpeta y ejecuta:
+          python bg_remover.py
+
+          Lee el error que aparece
+
+Razón 3: Tkinter no instalado (raro)
+Solución: Reinstala Python con Tkinter incluido
+
+========================================
+CUANDO PROCESAS LA PRIMERA IMAGEN:
+========================================
+
+Verás esto en la ventana:
+
+"Model 'u2net' loaded successfully"  <-- Modelo listo
+"Loaded: tu_foto.jpg"                <-- Imagen cargada
+"Processing image..."                <-- Procesando...
+
+Primera vez EXTRA:
+"Downloading u2net model..."         <-- Descargando
+[████████████░░░] 75%               <-- Progreso
+"Model downloaded successfully"      <-- ¡Listo!
+
+Luego:
+"Processing complete!"               <-- ¡Terminado!
+
+Y verás tu imagen SIN FONDO en la pantalla.
+
+========================================
+INDICADORES VISUALES:
+========================================
+
+✓ Imagen cargada correctamente:
+  - Se ve en el área derecha
+  - Info muestra tamaño: "1920x1080px"
+
+✓ Procesando:
+  - Barra de progreso se mueve
+  - Status: "Processing image..."
+
+✓ Listo:
+  - Imagen con cuadros de fondo (transparencia)
+  - Status: "Processing complete!"
+
+✓ Guardado exitoso:
+  - Mensaje popup: "Image saved successfully!"
+  - Status: "Saved: foto_no_bg.png"
+
+========================================
+COLORES Y APARIENCIA:
+========================================
+
+- Panel izquierdo: Gris claro con controles
+- Panel derecho: Gris oscuro (#2b2b2b)
+- Botones: Estilo Windows estándar
+- Sliders: Azul cuando se mueven
+- Barra inferior: Gris con texto negro
+
+Cuando hay transparencia:
+- Cuadros blancos y grises (como tablero de ajedrez)
+- Tu sujeto se ve encima de esos cuadros
+
+========================================
+TIEMPO DE ESPERA NORMAL:
+========================================
+
+Primera vez (descarga modelo):
+- 1-3 minutos (depende de internet)
+- Solo pasa UNA VEZ
+
+Procesar imagen HD (1920x1080):
+- 2-5 segundos
+
+Procesar imagen 4K:
+- 5-10 segundos
+
+Procesar imagen 8K:
+- 15-30 segundos
+
+========================================
+¿PROBLEMAS COMUNES?
+========================================
+
+Problema: Ventana no aparece
+- Busca en barra de tareas
+- Presiona Alt+Tab para cambiar ventanas
+
+Problema: "Model download failed"
+- Revisa conexión a internet
+- Ejecuta de nuevo
+
+Problema: Ventana aparece y cierra inmediatamente
+- Abre Command Prompt
+- Ve al folder: cd Desktop\jibaro-image-resizer
+- Ejecuta: python bg_remover.py
+- Lee el error
+
+Problema: "No module named 'tkinter'"
+- Reinstala Python
+- Marca la opción "tcl/tk and IDLE"
+
+========================================
+ATAJOS DE TECLADO:
+========================================
+
+Ctrl+O  → Abre imagen
+Ctrl+S  → Guarda resultado
+
+========================================
+
+¡Si ves la ventana con los botones y el área gris,
+TODO ESTÁ FUNCIONANDO CORRECTAMENTE!
+
+Ahora solo abre una imagen y procésala.
+
+========================================
